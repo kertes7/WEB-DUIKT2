@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №2</p>
+      <h1>Функції, області видимості та замикання</h1>
+      <p class="hero__lead">
+        На сторінці зібрані приклади функцій, роботи з <code>this</code>, каррінгу, замикань і двох практичних
+        завдань через <code>prompt()</code>.
+      </p>
+    </div>
+    <div class="hero__toolbar">
+      <button id="runDemo" class="button">Запустити основне демо</button>
+      <button id="runSurvey" class="button button--ghost">Функціональна анкета</button>
+      <button id="runConverter" class="button button--ghost">Конвертер температур</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel panel--accent">
+      <h2>Замикання-лічильник</h2>
+      <p>Лічильник зберігає значення у локальній змінній функції <code>createCounter()</code>.</p>
+      <div class="counter-box">
+        <span id="counterValue">0</span>
+        <button id="incrementCounter" class="button">Збільшити</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Функціональні блоки</h2>
+      <ul class="list">
+        <li>Функція-оголошення <code>greet()</code></li>
+        <li>Функціональний вираз <code>multiply</code></li>
+        <li>Стрілочна функція <code>divide</code></li>
+        <li>Області видимості та обробка помилки</li>
+        <li><code>this</code>, <code>bind()</code> та каррінг</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Журнал виконання</h2>
+      <pre id="logOutput" class="console"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

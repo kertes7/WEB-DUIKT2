@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №7</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №7</p>
+      <h1>JSON, localStorage та обробка інформації</h1>
+      <p class="hero__lead">
+        На сторінці поєднані приклади <code>JSON.parse</code>, <code>JSON.stringify</code>, методів
+        <code>map/filter/reduce</code> і to-do list зі збереженням у <code>localStorage</code>.
+      </p>
+    </div>
+    <div class="hero__actions">
+      <button id="loadData" class="button">Показати приклади даних</button>
+      <button id="simulateError" class="button button--ghost">Симуляція помилки JSON</button>
+      <button id="clearTasks" class="button button--ghost">Очистити список</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>To-do list із localStorage</h2>
+      <div class="toolbar">
+        <input id="taskInput" type="text" placeholder="Введіть завдання">
+        <button id="addTask" class="button">Додати завдання</button>
+      </div>
+      <p class="hint">Натисніть на іконку видалення, щоб прибрати завдання через делегування подій.</p>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Вивід даних</h2>
+      <pre id="output" class="console"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

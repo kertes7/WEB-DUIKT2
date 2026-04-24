@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторний проєкт: Фільмова база</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Лабораторна робота 04–06</p>
+      <h1>Фільмова база</h1>
+      <p class="hero__lead">
+        Односторінковий застосунок для роботи з TV Maze API: завантаження серіалів, фільтрація за назвою та жанром,
+        сортування і відображення карток із деталями.
+      </p>
+    </div>
+    <button id="reloadData" class="button">Оновити дані</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel controls">
+      <label>
+        Пошук за назвою
+        <input id="searchInput" type="search" placeholder="Наприклад, girls або office">
+      </label>
+
+      <label>
+        Жанр
+        <select id="genreFilter">
+          <option value="all">Усі жанри</option>
+        </select>
+      </label>
+
+      <label>
+        Сортування
+        <select id="sortSelect">
+          <option value="name">За алфавітом</option>
+          <option value="rating">За рейтингом</option>
+          <option value="year">За роком прем'єри</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <h2>Каталог</h2>
+        <span id="status" class="status">Завантаження...</span>
+      </div>
+      <div id="moviesGrid" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота: Конструктор резюме</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Лабораторна робота 01–03</p>
+      <h1>Конструктор резюме</h1>
+      <p class="hero__lead">
+        Односторінковий застосунок із формами, валідацією, ООП-моделями, DOM-рендерингом і збереженням у
+        <code>localStorage</code>.
+      </p>
+    </div>
+    <div class="hero__actions">
+      <button id="fillDemo" class="button">Заповнити демо</button>
+      <button id="saveResume" class="button button--ghost">Зберегти в localStorage</button>
+      <button id="restoreResume" class="button button--ghost">Відновити з localStorage</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Форма введення даних</h2>
+      <form id="resumeForm" class="form">
+        <div class="form-grid">
+          <label>
+            Ім'я
+            <input id="fullName" type="text" placeholder="Анастасія Коваль" required>
+          </label>
+
+          <label>
+            Вік
+            <input id="age" type="number" min="1" placeholder="21" required>
+          </label>
+
+          <label>
+            Контакти
+            <input id="contacts" type="text" placeholder="email, телефон, Telegram" required>
+          </label>
+
+          <label>
+            Місто
+            <input id="city" type="text" placeholder="Київ" required>
+          </label>
+        </div>
+
+        <label>
+          Короткий summary
+          <textarea id="summary" rows="3" placeholder="Коротко про себе"></textarea>
+        </label>
+
+        <div class="form-grid">
+          <label>
+            Посада / роль
+            <input id="experienceRole" type="text" placeholder="Junior Frontend Developer" required>
+          </label>
+
+          <label>
+            Компанія / проєкт
+            <input id="experienceCompany" type="text" placeholder="Freelance / навчальний проєкт" required>
+          </label>
+
+          <label>
+            Досвід у роках
+            <input id="experienceYears" type="number" min="0" placeholder="1" required>
+          </label>
+
+          <label>
+            Освітній ступінь
+            <input id="educationDegree" type="text" placeholder="Бакалавр комп'ютерних наук" required>
+          </label>
+        </div>
+
+        <label>
+          Досягнення / задачі
+          <textarea id="experienceDetails" rows="4" placeholder="Кожен пункт з нового рядка"></textarea>
+        </label>
+
+        <div class="form-grid">
+          <label>
+            Навчальний заклад
+            <input id="educationInstitution" type="text" placeholder="Університет" required>
+          </label>
+
+          <label>
+            Рік завершення
+            <input id="educationYear" type="number" min="2000" placeholder="2027" required>
+          </label>
+        </div>
+
+        <label>
+          Освітні досягнення
+          <textarea id="educationDetails" rows="3" placeholder="Курси, сертифікати, улюблені дисципліни"></textarea>
+        </label>
+
+        <label>
+          Навички
+          <textarea id="skills" rows="3" placeholder="JavaScript&#10;HTML/CSS&#10;React"></textarea>
+        </label>
+
+        <div class="form__actions">
+          <button type="submit" class="button">Згенерувати резюме</button>
+          <button type="button" id="clearForm" class="button button--ghost">Очистити форму</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Попередній перегляд</h2>
+      <div id="resumePreview" class="preview">
+        <p class="placeholder">Заповніть форму та натисніть «Згенерувати резюме».</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

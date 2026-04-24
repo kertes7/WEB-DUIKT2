@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №3</p>
+      <h1>Об’єктно-орієнтоване програмування в JavaScript</h1>
+      <p class="hero__lead">
+        Застосунок демонструє об’єктний літерал, функцію-конструктор, класи, наслідування, геттери/сеттери,
+        перевизначення методу <code>display()</code> та інтерактивну бібліотеку користувачів.
+      </p>
+    </div>
+    <div class="hero__actions">
+      <button id="seedData" class="button">Створити приклади</button>
+      <button id="promptWizard" class="button button--ghost">Додати через prompt()</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Форма створення користувача</h2>
+      <form id="memberForm" class="form">
+        <label>
+          Тип користувача
+          <select id="memberType">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </label>
+
+        <label>
+          Ім'я
+          <input id="memberName" type="text" placeholder="Наприклад, Марія" required>
+        </label>
+
+        <label>
+          Вік
+          <input id="memberAge" type="number" placeholder="18" min="1" required>
+        </label>
+
+        <label>
+          Професія
+          <input id="memberProfession" type="text" placeholder="Frontend Developer" required>
+        </label>
+
+        <label id="roleField">
+          Роль адміністратора
+          <input id="memberRole" type="text" placeholder="Content Manager">
+        </label>
+
+        <div class="form__actions">
+          <button type="submit" class="button">Зберегти</button>
+          <button type="button" id="cancelEdit" class="button button--ghost">Скасувати редагування</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Бібліотека користувачів</h2>
+      <div id="memberList" class="card-grid">
+        <div class="empty-state">Поки що список порожній. Додайте першого користувача.</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Журнал OOP-демо</h2>
+      <pre id="logOutput" class="console"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

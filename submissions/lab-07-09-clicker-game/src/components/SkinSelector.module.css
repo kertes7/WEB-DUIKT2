@@ -1,0 +1,46 @@
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--skin-glow), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tag {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--skin-accent);
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.card p {
+  margin: 8px 0 0;
+  color: rgba(248, 246, 241, 0.7);
+}
+
+.card button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-weight: 700;
+  color: #0d0d0d;
+  background: var(--skin-accent);
+  cursor: pointer;
+}
+
+.activeButton {
+  opacity: 0.85;
+}

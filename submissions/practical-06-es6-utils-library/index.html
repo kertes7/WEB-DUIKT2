@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №6</p>
+      <h1>Модульна система та сучасні можливості ES6+</h1>
+      <p class="hero__lead">
+        Проєкт побудовано на ES-модулях з <code>import/export</code>. На сторінці показані шаблонні рядки,
+        деструктуризація, spread/rest та модульна бібліотека утиліт.
+      </p>
+    </div>
+    <button id="rerender" class="button">Перезапустити демо</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Результат модульного демо</h2>
+      <div id="app" class="result-grid"></div>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

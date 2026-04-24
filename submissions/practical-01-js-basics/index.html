@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">Практична робота №1</p>
+      <h1>Вступ до JavaScript, DevTools, змінні та типи даних</h1>
+      <p class="hero__lead">
+        Сторінка демонструє strict mode, базові типи даних, перетворення типів та взаємодію з користувачем через
+        <code>alert()</code>, <code>prompt()</code> і <code>confirm()</code>.
+      </p>
+    </div>
+    <div class="hero__actions">
+      <button id="runSurvey" class="button">Запустити анкету</button>
+      <button id="showExamples" class="button button--ghost">Показати приклади типів</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Основні теми</h2>
+      <ul class="feature-list">
+        <li>Підключення JavaScript через зовнішній файл</li>
+        <li>Робота у строгому режимі <code>"use strict"</code></li>
+        <li>Змінні <code>let</code>, <code>const</code>, <code>var</code></li>
+        <li>Типи <code>number</code>, <code>string</code>, <code>boolean</code>, <code>null</code>, <code>undefined</code>, <code>object</code>, <code>symbol</code>, <code>bigint</code></li>
+        <li>Перетворення типів через <code>Number()</code>, <code>String()</code>, <code>Boolean()</code></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Результат анкети</h2>
+      <div id="surveyResult" class="state-card state-card--empty">
+        Натисніть «Запустити анкету», щоб зібрати дані користувача та побачити результат.
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Типи даних та <code>typeof</code></h2>
+      <div id="typeExamples" class="card-grid"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №4</p>
+      <h1>Робота з DOM та подіями</h1>
+      <p class="hero__lead">
+        Інтерактивний to-do list демонструє вибір DOM-елементів, створення вузлів, обробку подій та делегування при
+        видаленні елементів зі списку.
+      </p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>To-do list</h2>
+      <div class="toolbar">
+        <input id="taskInput" type="text" placeholder="Введіть завдання">
+        <button id="addTask" class="button">Додати завдання</button>
+      </div>
+      <p class="hint">Натисніть на задачу в списку, щоб видалити її через делегування подій.</p>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <section class="panel panel--side">
+      <div>
+        <h2>Подієва модель</h2>
+        <p class="meta"><strong>Захоплення:</strong> лог фіксує елемент, на який клікнув користувач.</p>
+        <p class="meta"><strong>Спливання:</strong> на фазі bubble елемент видаляється зі списку.</p>
+      </div>
+      <div>
+        <h2>Журнал подій</h2>
+        <pre id="eventLog" class="console"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

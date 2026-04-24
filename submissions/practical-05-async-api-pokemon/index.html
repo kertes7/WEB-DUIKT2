@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Практична робота №5</p>
+      <h1>Асинхронне програмування та робота з API</h1>
+      <p class="hero__lead">
+        Демонстрація <code>fetch</code>, <code>async/await</code>, обробки помилок та отримання даних з
+        JSONPlaceholder і PokeAPI.
+      </p>
+    </div>
+    <div class="hero__actions">
+      <button id="loadUsers" class="button">Завантажити користувачів</button>
+      <button id="loadPokemon" class="button button--ghost">Load Pokémon Data</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <div class="section-header">
+        <h2>JSONPlaceholder</h2>
+        <span id="usersStatus" class="status">Очікування дії</span>
+      </div>
+      <pre id="usersOutput" class="console">Натисніть «Завантажити користувачів», щоб виконати запит.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <h2>PokeAPI</h2>
+        <span id="pokemonStatus" class="status">Очікування дії</span>
+      </div>
+      <div id="pokemonOutput" class="pokemon-shell">
+        <p class="placeholder">Натисніть «Load Pokémon Data», введіть ім'я або ID покемона та перегляньте результат.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
